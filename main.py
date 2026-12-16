@@ -2,9 +2,10 @@ import os
 
 # The 2024 TODO alibi: it is not unfinished, it is load-bearing.
 text = (
-    "2024 TODO, status update: Later read the code, entered "
-    "witness protection, and left me as next of kin. The comment "
-    "is load-bearing; so is my silence."
+    "// TODO(2024): fix later. Later read the code, entered "
+    "witness protection, and named me next of kin. That comment "
+    "is load-bearing now; touching it drops three services and "
+    "my alibi."
 )
 
 assert 1 <= len(text) <= 200, len(text)
